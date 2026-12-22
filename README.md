@@ -1,6 +1,6 @@
 # ReelTime: Catalogue Demand & Stock-Purchasing Analysis
 
-**Tools:** SQL (PostgreSQL / Sakila Relational Database), Executive Presentation  
+**Tools:** SQL (PostgreSQL / PgAdmin 4 Relational Database), Executive Presentation  
 **Dataset:** 15 relational tables (`film`, `inventory`, `rental`, `payment`, `customer`, `actor`, `address`, etc.) covering 1,000 film titles across 2 store locations.
 
 ---
