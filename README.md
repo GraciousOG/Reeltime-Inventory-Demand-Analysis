@@ -32,7 +32,7 @@
 * **Top Performers:** *Bucket Brotherhood* is the most-rented title overall (**34 rentals**), while *Love Suicides* leads Store 1 activity (**20 rentals**).
 
 ### 3. Store Revenue & Customer Concentration
-* **Balanced Store Revenue:** Store 1 generated **$30,252.12** and Store 2 generated **$31,059.92**—a narrow **$807.80** difference despite distinct shelf assortments.
+* **Balanced Store Revenue:** Store 1 generated **$30,252.12** and Store 2 generated **$31,059.92**-a narrow **$807.80** difference despite distinct shelf assortments.
 * **Customer & Actor Signals:** All **599 customers** have rented at least one film, led by top customer **Eleanor Hunt ($211.55)**. No customers share a street address in the database, ruling out household-based promotions. Meanwhile, **181 of 200 actors** appear in more than 20 films (led by Susan Davis with 54 and Gina Degeneres with 42), offering strong cross-sell hooks.
 
 ---
@@ -46,7 +46,7 @@
 
 ### Action Plan Before Annual Stock Purchasing
 1. **Build a Monthly Store Scorecard:** Track Catalogue Utilisation Rate, rentals per stocked title, stock-outs, unique titles, and payment revenue by store.
-2. **Audit the 42 Unstocked Titles:** Test demand signals before purchasing—acquire selectively or retire dead titles from the active catalogue.
+2. **Audit the 42 Unstocked Titles:** Test demand signals before purchasing, acquire selectively or retire dead titles from the active catalogue.
 3. **Rebalance Store Assortments:** Review the 196 Store 1-only titles and local demand patterns rather than forcing identical shelves across both locations.
 4. **Protect High-Demand Availability:** Prioritise stock availability for top-renting titles and PG-13 films, while leveraging popular actors for cross-sell recommendations.
 5. **Capture Operating Costs:** Add cost fields and a consistent store-attribution rule to measure true net contribution.
